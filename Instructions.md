@@ -20,3 +20,7 @@ When adding virtual supports, you may place the modules anywhere, or on a vehicl
 
 Each individual module represents a support entity. For physical supports, sync the appropriate vehicle to the module to assign that vehicle on mission start. Virtual support modules do not need to be synced to anything.
 
+### Player Instructions
+
+To use the supports, open the ACE Self-interaction menu and hover over the Support Services action, from there you will find the different categories of supports you can choose from.
+
