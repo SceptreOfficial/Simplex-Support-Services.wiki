@@ -1,4 +1,4 @@
-When it comes to how supports are processed, there are **physical** and **virtual** support entities. Physical supports are actual vehicles on the map, whereas virtual supports are simulated from game logic and spawned in as needed.
+When it comes to how supports are processed, there are **physical** and **virtual** support entities. Physical supports are actual vehicles on the map, whereas virtual supports are just spawned in as needed.
 
 **Physical supports**
 - Artillery
@@ -16,11 +16,16 @@ When adding physical supports, you will need to place the modules on the appropr
 
 When adding virtual supports, you may place the modules anywhere, or on a vehicle related to the support to inherit the defaults in the dialog.
 
+After the support is added, you may use the 'Assign Requesters' module to give specific players access to the support. To use the module with zeus, either place the module on a unit, or anywhere to use the zeus selection feature. If you use the zeus selection feature, you must select all the units you wish to assign, and press the Enter key. Once the unit(s) are selected, a dialog containing all available supports will be shown. Simply select which supports you wish to assign and press confirm.
+
 ### Editor Instructions
 
-Each individual module represents a support entity. For physical supports, sync the appropriate vehicle to the module to assign that vehicle on mission start. Virtual support modules do not need to be synced to anything.
+Each individual module represents a support entity. For physical supports, sync the appropriate vehicle to the module to assign that vehicle on mission start. Virtual support modules do not need to be synced to any vehicles.
+
+To give specific players access to the supports, use the 'Assign Requesters' module. To use the module in the editor, place the module anywhere and sync the desired players and support MODULES to this module.
 
 ### Player Instructions
 
-To use the supports, open the ACE Self-interaction menu and hover over the Support Services action, from there you will find the different categories of supports you can choose from.
+To use the supports, open the ACE Self-interaction menu (Default keybind: Ctrl + Windows Key) and hover over the 'Support Services' action, from there you will find the different categories of supports you can choose from.
+You may also directly interact with transport vehicles if you are near or inside of one.
 
