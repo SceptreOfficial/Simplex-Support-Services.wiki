@@ -22,7 +22,9 @@ After the support is added, you may use the 'Assign Requesters' module to give s
 
 Each individual module represents a support entity. For physical supports, sync the appropriate vehicle to the module to assign that vehicle on mission start. Virtual support modules do not need to be synced to any vehicles.
 
-To give specific players access to the supports, use the 'Assign Requesters' module. To use the module in the editor, place the module anywhere and sync the desired players and support MODULES to this module.
+To give specific players access to the supports, use the 'Assign Requesters' module. To use the module in the editor, place the module anywhere and sync the desired support modules, then input your desired unit variable names in the 'Assignment List' attribute.
+
+_NOTE: Syncing players to the assignment module was the old method, but it is **NOT** JIP compatible. Use the list attribute instead._
 
 ### Player Instructions
 
