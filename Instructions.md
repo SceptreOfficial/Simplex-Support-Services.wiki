@@ -3,7 +3,7 @@ When it comes to how supports are processed, there are **physical** and **virtua
 **Physical supports**
 - Artillery
 - CAS Helicopters
-- Transport Helicopters
+- Transport (all types)
 
 **Virtual supports**
 - CAS Drones
@@ -31,3 +31,5 @@ _NOTE: Syncing players to the assignment module was the old method, but it is **
 To use the supports, open the ACE Self-interaction menu (Default keybind: Ctrl + Windows Key) and hover over the 'Support Services' action, from there you will find the different categories of supports you can choose from.
 You may also directly interact with transport vehicles if you are near or inside of one.
 
+- CAS Drones can be controlled as usual from the UAV terminal. You will be given one automatically if you call the request. (This can be disabled in addon options)
+- CAS Gunships can be controlled by selecting the green icon on the support menu. This will give you immediate control of the gunner.
