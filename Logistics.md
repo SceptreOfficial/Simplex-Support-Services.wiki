@@ -14,7 +14,7 @@ Here is an example list that has a few vehicles and a _custom_ supply box:
     "B_Quadbike_01_F",
     "B_LSV_01_armed_F",
     "B_MRAP_01_hmg_F",
-    ["B_supplyCrate_F","Ammo","\A3\Ui_f\data\IGUI\Cfg\simpleTasks\types\rearm_ca.paa",{
+    ["B_supplyCrate_F","Weapons/Ammo","\A3\Ui_f\data\IGUI\Cfg\simpleTasks\types\rearm_ca.paa",{
         clearItemCargoGlobal _this;
         clearMagazineCargoGlobal _this;
         clearWeaponCargoGlobal _this;
