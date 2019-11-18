@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Module_Attributes.png)
 
+## Item lists
+
 The **List Function** is basically code that must return an array of items you want to use in the selection dialog. This code will be executed every time the dialog is opened, so if you define the list as a global variable, it can be changed at any time.
 
 Each list item may simply be a classname string, or if you want to define more specific details, use an array that accepts the following arguments:
@@ -43,3 +45,11 @@ Here is an example list that has a few vehicles and a _custom_ supply box:
 },_this] call CBA_fnc_waitUntilAndExecute;
 ```
 ![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Smoke.png)
+
+## Logistics station booths
+
+The **Logistics Station** module has an extra feature that allows you to sync objects you wish to become "booths" for that station. Any synced objects will have the logistics station action added to them.
+
+![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Booth_Sync.png)
+
+![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Booth.png)
