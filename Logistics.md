@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Module_Attributes.png)
 
-The List Function is basically code that must return an array of items you want to use in the selection dialog. This code will be executed every time the dialog is opened, so if you define the list as a global variable, it can be changed at any time.
+The **List Function** is basically code that must return an array of items you want to use in the selection dialog. This code will be executed every time the dialog is opened, so if you define the list as a global variable, it can be changed at any time.
 
 Each list item may simply be a classname string, or if you want to define more specific details, use an array that accepts the following arguments:
 
@@ -32,7 +32,7 @@ Here is an example list that has a few vehicles and a _custom_ supply box:
 ```
 ![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Dialog.png)
 
-'Universal Init Code' will be executed for every item that is spawned. For example, this can be used to spawn a smoke grenade for all airdropped cargo:
+**Universal Init Code** will be executed for every item that is spawned. For example, this can be used to spawn a smoke grenade for all airdropped cargo:
 
 ```sqf
 [{
