@@ -38,6 +38,6 @@ Here is an example list that has a few vehicles and a _custom_ supply box:
     isNull _this || {getPos _this # 2 < 1}
 },{
     if (isNull _this) exitWith {};
-    "SmokeShell" createVehicle getPos _this;
+    "SmokeShellYellow" createVehicle getPos _this;
 },_this] call CBA_fnc_waitUntilAndExecute;
 ```
