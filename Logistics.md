@@ -30,6 +30,7 @@ Here is an example list that has a few vehicles and a _custom_ supply box:
     }]
 ]
 ```
+![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Dialog.png)
 
 'Universal Init Code' will be executed for every item that is spawned. For example, this can be used to spawn a smoke grenade for all airdropped cargo:
 
@@ -41,3 +42,4 @@ Here is an example list that has a few vehicles and a _custom_ supply box:
     "SmokeShellYellow" createVehicle getPos _this;
 },_this] call CBA_fnc_waitUntilAndExecute;
 ```
+![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Smoke.png)
