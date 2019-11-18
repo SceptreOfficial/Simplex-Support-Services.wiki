@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Module_Attributes.png)
+
 The List Function is basically code that must return an array of items you want to use in the selection dialog. This code will be executed every time the dialog is opened, so if you define the list as a global variable, it can be changed at any time.
 
 Each list item may simply be a classname string, or if you want to define more specific details, use an array that accepts the following arguments:
