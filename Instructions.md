@@ -9,6 +9,7 @@ When it comes to how supports are processed, there are **physical** and **virtua
 - CAS Drones
 - CAS Gunships
 - CAS Planes
+- Logistics Airdrops
 
 ### Zeus Instructions
 
@@ -16,15 +17,12 @@ When adding physical supports, you will need to place the modules on the appropr
 
 When adding virtual supports, you may place the modules anywhere, or on a vehicle related to the support to inherit the defaults in the dialog.
 
-After the support is added, you may use the 'Assign Requesters' module to give specific players access to the support. To use the module with zeus, either place the module on a unit, or anywhere to use the zeus selection feature. If you use the zeus selection feature, you must select all the units you wish to assign, and press the Enter key. Once the unit(s) are selected, a dialog containing all available supports will be shown. Simply select which supports you wish to assign and press confirm.
-
 ### Editor Instructions
 
-Each individual module represents a support entity. For physical supports, sync the appropriate vehicle to the module to assign that vehicle on mission start. Virtual support modules do not need to be synced to any vehicles.
+For physical supports, sync the appropriate vehicle to the module to assign that vehicle on mission start. 
+Virtual support modules do not need to be synced to any vehicles, and can be placed anywhere.
 
-To give specific players access to the supports, use the 'Assign Requesters' module. To use the module in the editor, place the module anywhere and sync the desired support modules, then input your desired unit variable names in the 'Assignment List' attribute.
-
-_NOTE: Syncing players to the assignment module was the old method, but it is **NOT** JIP compatible. Use the list attribute instead._
+Customize the module attributes as you wish.
 
 ### Player Instructions
 
@@ -33,3 +31,54 @@ You may also directly interact with transport vehicles if you are near or inside
 
 - CAS Drones can be controlled as usual from the UAV terminal. You will be given one automatically if you call the request. (This can be disabled in addon options)
 - CAS Gunships can be controlled by selecting the green icon on the support menu. This will give you immediate control of the gunner.
+
+## Advanced Module Attributes
+
+### Access Items
+
+This field lets you designate what inventory items will allow access to the support. It will check ALL items a unit's loadout, so you may use backpacks or other gear as well. Simply add the item class names you wish to check for, separated by commas.
+
+Example:
+```
+itemMap,itemRadio,TFAR_anprc152
+```
+
+### Access condition
+
+This is code evaluated locally on the requester's machine which must return `true` for the support to be accessible.
+
+Here is an example of assigning "permissions":
+```sqf
+// Access Condition
+player getVariable ["canUseSSS",false]
+```
+
+```sqf
+// Player init
+this setVariable ["canUseSSS",true,true];
+```
+
+### Request Approval Condition
+
+This is code evaluated locally on the requester's machine that must return true for requests to be fulfilled. This is useful if you want to restrict certain areas from artillery, or prevent calls too far from an objective.
+
+Passed arguments:
+- 0: Request position <ARRAY>
+
+Accepted return values:
+- 0: Approval <BOOL>
+- 1: Denial reason <STRING>
+
+The denial reason will be appended to the chat message when 'approval' returns `false`.
+
+Here is an example condition of checking blacklist markers to deny artillery strikes:
+
+```sqf
+{(_this # 0) inArea _x} count ["noArty_1","noArty_2","noArty_3"] == 0
+```
+
+Here's the above example, but with a denial reason:
+
+```sqf
+[{(_this # 0) inArea _x} count ["noArty_1","noArty_2","noArty_3"] == 0,"Strike position in blacklisted area."]
+```
