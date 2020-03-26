@@ -60,7 +60,7 @@ this setVariable ["canUseSSS",true,true];
 
 ### Request Approval Condition
 
-This is code evaluated locally on the requester's machine that must return true for requests to be fulfilled. This is useful if you want to restrict certain areas from artillery, or prevent calls too far from an objective.
+This is code evaluated locally on the requester's machine that must return `true` for requests to be fulfilled. This is useful if you want to restrict certain areas from artillery, or prevent calls too far from an objective.
 
 Passed arguments:
 - 0: Request position <ARRAY>
