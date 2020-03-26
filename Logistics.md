@@ -34,17 +34,7 @@ Here is an example list that has a few vehicles and a _custom_ supply box:
 ```
 ![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Dialog.png)
 
-**Universal Init Code** will be executed for every item that is spawned. For example, this can be used to spawn a smoke grenade for all airdropped cargo:
-
-```sqf
-[{
-    isNull _this || {getPos _this # 2 < 1}
-},{
-    if (isNull _this) exitWith {};
-    "SmokeShellYellow" createVehicle getPos _this;
-},_this] call CBA_fnc_waitUntilAndExecute;
-```
-![](https://raw.githubusercontent.com/SceptreOfficial/Simplex-Support-Services/master/assets/Logistics_Example_Smoke.png)
+**Universal Init Code** will be executed for _every_ item that is spawned. This can be used to apply default inventory items, textures, etc.
 
 ## Logistics station booths
 
