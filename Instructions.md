@@ -36,7 +36,7 @@ You may also directly interact with transport vehicles if you are near or inside
 
 ### Access Items
 
-This field lets you designate what inventory items will allow access to the support. It will check ALL items a unit's loadout, so you may use backpacks or other gear as well. Simply add the item class names you wish to check for, separated by commas.
+This field lets you designate what inventory items will allow access to the support. It will check ALL items a unit's loadout, so you may use backpacks or other gear as well. Simply add the item class names you wish to check for, separated by commas. If no items are listed, the support will be accessible to everyone.
 
 Example:
 ```
