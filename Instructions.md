@@ -47,7 +47,12 @@ itemMap,itemRadio,TFAR_anprc152
 
 This is code evaluated locally on the requester's machine which must return `true` for the support to be accessible.
 
-Here is an example of assigning "permissions":
+Here is an example of using a player name/variable list:
+```sqf
+player in [p1,p2,p3,p4]
+```
+
+Here is an example of assigning "permissions" via variable:
 ```sqf
 // Access Condition
 player getVariable ["canUseSSS",false]
