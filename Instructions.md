@@ -45,7 +45,7 @@ itemMap,itemRadio,TFAR_anprc152
 
 ### Access condition
 
-This is code evaluated locally on the requester's machine which must return `true` for the support to be accessible.
+This is code evaluated locally on the requester's machine which must return `true` for the support to be accessible. If access items are defined, players must have an item, AND this condition return true to gain access to the support.
 
 Here is an example of using a player name/variable list:
 ```sqf
