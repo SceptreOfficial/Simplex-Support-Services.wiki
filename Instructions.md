@@ -36,7 +36,7 @@ You may also directly interact with transport vehicles if you are near or inside
 
 ### Access Items
 
-This field lets you designate what inventory items will allow access to the support. It will check ALL items a unit's loadout, so you may use backpacks or other gear as well. Simply add the item class names you wish to check for, separated by commas. If no items are listed, the support will be accessible to everyone.
+This field lets you designate what inventory items will allow access to the support. Only 1 item needs to be found for the support to be available. Simply add the item class names you wish to check for, separated by commas. If no items are listed, the support will be accessible to everyone.
 
 Example:
 ```
@@ -47,20 +47,25 @@ itemMap,itemRadio,TFAR_anprc152
 
 This is code evaluated locally on the requester's machine which must return `true` for the support to be accessible. Players must have an appropriate access item (if defined), AND this condition return true to gain access to the support.
 
-Here is an example of using a player name/variable list:
+Example using a player variable list:
 ```sqf
 player in [p1,p2,p3,p4]
 ```
 
-Here is an example of assigning "permissions" via variable:
+Example for using steam IDs to allow access (Editing note: only works in MP enviroment):
 ```sqf
-// Access Condition
-player getVariable ["canUseSSS",false]
+getPlayerUID player in ["76561198074176965"]
+```
+
+Example of assigning "permissions" via special variable:
+```sqf
+// Support 'Access Condition'
+player getVariable ["myCustomVariable",false]
 ```
 
 ```sqf
-// Player init
-this setVariable ["canUseSSS",true,true];
+// Init for units you want to have access
+this setVariable ["myCustomVariable",true,true];
 ```
 
 ### Request Approval Condition
