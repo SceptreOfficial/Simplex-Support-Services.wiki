@@ -1,4 +1,4 @@
-When it comes to how supports are processed, there are **physical** and **virtual** support entities. Physical supports are actual vehicles on the map, whereas virtual supports are just spawned in as needed.
+When it comes to how supports are processed, there are **physical** and **virtual** support entities. Physical supports are actual vehicles on the map, whereas virtual supports are just spawned in as needed. With that in mind, physical supports must be synced to a vehicle, but virtual supports require changing the vehicle class name in the module settings.
 
 **Physical supports**
 - Artillery
