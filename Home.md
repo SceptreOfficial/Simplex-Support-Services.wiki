@@ -1,4 +1,4 @@
-Welcome to the Simplex Support Services wiki! Here you will find instructions for basic setup and detailed documentation for advanced users.
+Welcome to the Simplex Support Services wiki!
 
 For basic setup instructions, see [Instructions](https://github.com/SceptreOfficial/Simplex-Support-Services/wiki/1.-Instructions).
 
